@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adil Baloch — Web Developer</title>
+  <meta name="description" content="Adil Baloch is a web developer building fast, modern and secure websites and web applications with HTML, CSS, JavaScript, PHP and MySQL." />
+  <meta name="author" content="Adil Baloch" />
+  <meta name="theme-color" content="#0b1226" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Adil Baloch — Web Developer" />
+  <meta property="og:description" content="Fast, modern websites and web apps that help businesses grow online." />
+  <meta property="og:image" content="assets/og-image.jpg" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="logo"><span class="logo__bracket">&lt;</span>Adil<span class="logo__accent">.</span>dev<span class="logo__bracket">/&gt;</span></a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn--sm btn--primary nav__cta">Hire Me</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero__grid-bg"></div>
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <span class="badge"><span class="dot"></span> Available for freelance work</span>
+          <p class="hero__hello">Hi, I'm</p>
+          <h1 class="hero__name">Adil <span class="grad">Baloch</span></h1>
+          <h2 class="hero__role">I'm a <span class="typed" id="typed">Web Developer</span><span class="caret">|</span></h2>
+          <p class="hero__desc">I build fast, modern and responsive websites and web applications that help businesses grow online — from pixel-perfect front-ends to secure PHP &amp; MySQL back-ends.</p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">View My Work
+              <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M13.2 5.3l6.7 6.7-6.7 6.7-1.4-1.4 4.3-4.3H4v-2h12.1l-4.3-4.3z"/></svg>
+            </a>
+            <a href="https://wa.me/923142044207?text=Hi%20Adil%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn btn--ghost">
+              <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+              WhatsApp Me
+            </a>
+          </div>
+          <div class="hero__socials">
+            <a href="mailto:adil.shahid207@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5z"/></svg></a>
+            <a href="https://github.com/adilshahid207-hue" target="_blank" rel="noopener" aria-label="GitHub"><i class="devicon-github-original"></i></a>
+            <a href="tel:+923142044207" aria-label="Phone"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.3 1z"/></svg></a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="photo">
+            <div class="photo__ring"></div>
+            <div class="photo__blob"></div>
+            <img src="assets/adil-cutout.webp" alt="Adil Baloch, web developer" class="photo__img" width="719" height="845" />
+            <div class="chip chip--1"><i class="devicon-php-plain colored"></i> PHP</div>
+            <div class="chip chip--2"><i class="devicon-javascript-plain colored"></i> JavaScript</div>
+            <div class="chip chip--3"><i class="devicon-mysql-plain colored"></i> MySQL</div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__code reveal">
+          <div class="code-window">
+            <div class="code-window__bar"><i></i><i></i><i></i><span>developer.js</span></div>
+<pre><code><span class="k">const</span> <span class="v">developer</span> = {
+  <span class="p">name</span>: <span class="s">'Adil Baloch'</span>,
+  <span class="p">role</span>: <span class="s">'Web Developer'</span>,
+  <span class="p">location</span>: <span class="s">'Pakistan'</span>,
+  <span class="p">stack</span>: [<span class="s">'HTML'</span>, <span class="s">'CSS'</span>, <span class="s">'JS'</span>,
+          <span class="s">'PHP'</span>, <span class="s">'MySQL'</span>],
+  <span class="p">passion</span>: <span class="s">'Clean Code'</span>,
+  <span class="p">available</span>: <span class="b">true</span>
+};</code></pre>
+          </div>
+        </div>
+        <div class="about__text reveal">
+          <span class="eyebrow">About Me</span>
+          <h2 class="title">Turning ideas into <span class="grad">working websites</span></h2>
+          <p>I'm Adil, a web developer from Pakistan who loves building things for the web. I work across the full stack — crafting clean, responsive interfaces with HTML, CSS, JavaScript and Bootstrap, and powering them with solid back-ends written in PHP and MySQL.</p>
+          <p>I've built business websites and web-based management software for clients in the UK and Saudi Arabia. I care about fast load times, clean code, mobile-first design and delivering on time.</p>
+          <ul class="about__facts">
+            <li><span>Name</span>Adil Baloch</li>
+            <li><span>Role</span>Web Developer</li>
+            <li><span>Email</span><a href="mailto:adil.shahid207@gmail.com">adil.shahid207@gmail.com</a></li>
+            <li><span>Phone</span><a href="tel:+923142044207">0314 2044207</a></li>
+          </ul>
+          <a href="#contact" class="btn btn--primary">Let's Work Together</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">My Skills</span>
+          <h2 class="title">Technologies I <span class="grad">work with</span></h2>
+          <p class="subtitle">A practical toolkit for building complete, database-driven websites from start to finish.</p>
+        </div>
+
+        <div class="skill-groups">
+          <div class="skill-group reveal">
+            <h3><span class="ico">⌘</span> Frontend</h3>
+            <div class="skills">
+              <div class="skill"><i class="devicon-html5-plain colored"></i><span>HTML</span></div>
+              <div class="skill"><i class="devicon-css3-plain colored"></i><span>CSS</span></div>
+              <div class="skill"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+              <div class="skill"><i class="devicon-bootstrap-plain colored"></i><span>Bootstrap</span></div>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="ico">⚙</span> Backend &amp; Database</h3>
+            <div class="skills">
+              <div class="skill"><i class="devicon-php-plain colored"></i><span>PHP</span></div>
+              <div class="skill"><i class="devicon-azuresqldatabase-plain colored"></i><span>SQL</span></div>
+              <div class="skill"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h3><span class="ico">⚒</span> Tools &amp; Workflow</h3>
+            <div class="skills">
+              <div class="skill"><i class="devicon-git-plain colored"></i><span>Git</span></div>
+              <div class="skill"><i class="devicon-github-original"></i><span>GitHub</span></div>
+              <div class="skill"><i class="devicon-vscode-plain colored"></i><span>VS Code</span></div>
+              <div class="skill"><span class="xampp">X</span><span>XAMPP</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">What I Do</span>
+          <h2 class="title">Services I <span class="grad">offer</span></h2>
+          <p class="subtitle">From a simple landing page to a full management system — built properly, from the ground up.</p>
+        </div>
+        <div class="services">
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-6v2h3v2H7v-2h3v-2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2v10h16V6z"/></svg></div>
+            <h3>Website Development</h3>
+            <p>Professional business and company websites that look great, load fast and turn visitors into customers.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 3a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2H3v2h1a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h2v-2H8v-5a2 2 0 0 0-2-2 2 2 0 0 0 2-2V5h2V3zm8 0a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1v2h-1a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2v-2h2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5h-2V3z"/></svg></div>
+            <h3>Web Applications</h3>
+            <p>Custom dashboards, admin panels and management systems with secure PHP &amp; MySQL back-ends.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M17 1H7a2 2 0 0 0-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2zm0 18H7V5h10z"/></svg></div>
+            <h3>Responsive Design</h3>
+            <p>Mobile-first layouts with Bootstrap and modern CSS that work perfectly on phones, tablets and desktops.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 3C7 3 3 4.8 3 7v10c0 2.2 4 4 9 4s9-1.8 9-4V7c0-2.2-4-4-9-4zm0 2c4.4 0 7 1.4 7 2s-2.6 2-7 2-7-1.4-7-2 2.6-2 7-2zm7 12c0 .6-2.6 2-7 2s-7-1.4-7-2v-2.2c1.6 1 4.2 1.700 7 1.7s5.4-.6 7-1.7zm0-5c0 .6-2.6 2-7 2s-7-1.4-7-2V9.8c1.6 1 4.2 1.7 7 1.7s5.4-.6 7-1.7z"/></svg></div>
+            <h3>Database Design</h3>
+            <p>Well-structured MySQL databases, optimized SQL queries and reliable data handling for your app.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M22.7 19 13.6 9.9c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg></div>
+            <h3>Fixes &amp; Maintenance</h3>
+            <p>Bug fixing, speed optimization, updates and ongoing support to keep your website healthy.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M19.4 10A7.5 7.5 0 0 0 5.4 8 6 6 0 0 0 6 20h13a5 5 0 0 0 .4-10zM14 13v4h-4v-4H7l5-5 5 5z"/></svg></div>
+            <h3>Hosting &amp; Deployment</h3>
+            <p>Domain, hosting and deployment setup so your site goes live smoothly and stays online.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Portfolio</span>
+          <h2 class="title">Featured <span class="grad">projects</span></h2>
+          <p class="subtitle">Live websites I've worked on for real clients.</p>
+        </div>
+
+        <div class="projects">
+          <article class="project reveal">
+            <a class="project__preview project__preview--shield" href="https://nationalshieldpro.co.uk" target="_blank" rel="noopener">
+              <div class="browser">
+                <div class="browser__bar"><i></i><i></i><i></i><span>nationalshieldpro.co.uk</span></div>
+                <div class="browser__body">
+                  <div class="mock-logo">
+                    <svg viewBox="0 0 24 24" width="46" height="46"><path fill="currentColor" d="M12 1 3 5v6c0 5.6 3.8 10.7 9 12 5.2-1.3 9-6.4 9-12V5zm-1.5 15.5-4-4 1.4-1.4 2.6 2.6 6.1-6.1 1.4 1.4z"/></svg>
+                  </div>
+                  <div class="mock-title">National Shield Pro</div>
+                  <div class="mock-sub">Security Guard Management Software</div>
+                  <div class="mock-bars"><b></b><b></b><b></b></div>
+                </div>
+              </div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta"><span>United Kingdom</span><span>Web App</span></div>
+              <h3>National Shield Pro</h3>
+              <p>Security guard management software offering centralised workforce management, shift scheduling, patrol verification and operational records for security companies.</p>
+              <ul class="tags"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>Bootstrap</li></ul>
+              <a href="https://nationalshieldpro.co.uk" target="_blank" rel="noopener" class="link">Visit Live Site <span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <a class="project__preview project__preview--rank" href="https://rankpulse.co.uk/" target="_blank" rel="noopener">
+              <div class="browser">
+                <div class="browser__bar"><i></i><i></i><i></i><span>rankpulse.co.uk</span></div>
+                <div class="browser__body">
+                  <div class="mock-logo mock-logo--r"><span>R</span></div>
+                  <div class="mock-title">Rank Pulse</div>
+                  <div class="mock-sub">Digital Solutions in Saudi Arabia</div>
+                  <div class="mock-bars"><b></b><b></b><b></b></div>
+                </div>
+              </div>
+            </a>
+            <div class="project__body">
+              <div class="project__meta"><span>Saudi Arabia</span><span>Business Website</span></div>
+              <h3>Rank Pulse</h3>
+              <p>Corporate website for a digital agency offering software, mobile apps, e-commerce and AI solutions to businesses in Saudi Arabia.</p>
+              <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li></ul>
+              <a href="https://rankpulse.co.uk/" target="_blank" rel="noopener" class="link">Visit Live Site <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROCESS ===== -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">How I Work</span>
+          <h2 class="title">A simple, <span class="grad">clear process</span></h2>
+        </div>
+        <ol class="process">
+          <li class="reveal"><b>01</b><h3>Discuss</h3><p>We talk about your goals, audience and the features you need.</p></li>
+          <li class="reveal"><b>02</b><h3>Plan &amp; Design</h3><p>I map out pages, structure and a clean, modern design.</p></li>
+          <li class="reveal"><b>03</b><h3>Develop</h3><p>I build the site with clean, fast and secure code — and keep you updated.</p></li>
+          <li class="reveal"><b>04</b><h3>Launch &amp; Support</h3><p>Your site goes live, and I stay available for fixes and updates.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section section--alt" id="contact">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow">Contact</span>
+          <h2 class="title">Let's build something <span class="grad">great together</span></h2>
+          <p class="subtitle">Have a project in mind? Send me a message and let's talk about it.</p>
+        </div>
+
+        <div class="contact">
+          <div class="contact__info reveal">
+            <a class="info" href="https://wa.me/923142044207" target="_blank" rel="noopener">
+              <span class="info__icon info__icon--wa"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span>
+              <span><small>WhatsApp</small>0314 2044207</span>
+            </a>
+            <a class="info" href="tel:+923142044207">
+              <span class="info__icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.6 3.6a1 1 0 0 1-.3 1z"/></svg></span>
+              <span><small>Phone</small>+92 314 2044207</span>
+            </a>
+            <a class="info" href="mailto:adil.shahid207@gmail.com">
+              <span class="info__icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5z"/></svg></span>
+              <span><small>Email</small>adil.shahid207@gmail.com</span>
+            </a>
+            <div class="info info--static">
+              <span class="info__icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>
+              <span><small>Location</small>Pakistan · Working worldwide</span>
+            </div>
+          </div>
+
+          <form class="contact__form reveal" id="contactForm">
+            <div class="row">
+              <label>Your Name<input type="text" name="name" required placeholder="John Smith" /></label>
+              <label>Your Email<input type="email" name="email" placeholder="john@example.com" /></label>
+            </div>
+            <label>Subject<input type="text" name="subject" required placeholder="New website project" /></label>
+            <label>Message<textarea name="message" rows="5" required placeholder="Tell me about your project..."></textarea></label>
+            <div class="form__actions">
+              <button type="submit" class="btn btn--primary" data-via="whatsapp">Send via WhatsApp</button>
+              <button type="submit" class="btn btn--ghost" data-via="email">Send via Email</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="logo"><span class="logo__bracket">&lt;</span>Adil<span class="logo__accent">.</span>dev<span class="logo__bracket">/&gt;</span></a>
+      <p>© <span id="year"></span> Adil Baloch. All rights reserved.</p>
+      <a href="#home" class="to-top" aria-label="Back to top">↑</a>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/923142044207" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
